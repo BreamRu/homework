@@ -1,0 +1,106 @@
+.footer {
+    padding: 60px 0 40px;
+    margin-top: auto;
+    background-image: -webkit-gradient(linear, left top, right top, from(rgba(73,169,255,0.2)), to(rgba(252,124,217,0.2)));
+    background-image: linear-gradient(90deg, rgba(73,169,255,0.2) 0%, rgba(252,124,217,0.2) 100%);
+
+    text-align: center;
+}
+
+.footer-top {
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #d3cbd9;
+}
+
+.logo-footer-mb {
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    cursor: pointer;
+    -webkit-transition: -webkit-transform 0.2s;
+    transition: -webkit-transform 0.2s;
+    transition: transform 0.2s;
+    transition: transform 0.2s, -webkit-transform 0.2s;
+}
+
+.footer-hover:hover {
+    -webkit-transform: scale(1.1);
+        -ms-transform: scale(1.1);
+            transform: scale(1.1);
+}
+
+.menu ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 60px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: #535755;
+    -webkit-transition: color 0.2s;
+    transition: color 0.2s;
+}
+
+.menu li {
+    -webkit-transition: -webkit-transform 0.2s;
+    transition: -webkit-transform 0.2s;
+    transition: transform 0.2s;
+    transition: transform 0.2s, -webkit-transform 0.2s;
+}
+
+.menu a:hover {
+    color: #3596ed;
+}
+
+.menu li:hover {
+    -webkit-transform: scale(1.1);
+        -ms-transform: scale(1.1);
+            transform: scale(1.1);
+}
+
+.copyright {
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    color: #858e8a;
+}
+
+/*
+1200px
+992px
+768px
+576px
+375px
+*/
+
+@media (width <= 768px) {
+  .menu ul {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 25px;
+  }
+}
+
+@media (width <= 576px) {
+  .footer {
+    padding-top: 40px;
+  }
+}
